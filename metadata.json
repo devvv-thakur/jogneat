@@ -1,0 +1,6 @@
+{
+  "name": "Jog & Eat — Healthy Breakfast Delivery in Bangalore",
+  "description": "Fresh overnight oats, smoothies, cold-pressed juices, and salads delivered daily in Bangalore with an interactive nutrition tracker and meal plan builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
